@@ -1,0 +1,20 @@
+public class Customer extends Person{
+    private String frequentFlyerNumber;
+
+    public Customer(String name, Address address, String email, String phone, Account account, String frequentFlyerNumber) {
+        super(name, address, email, phone, account);
+        this.frequentFlyerNumber = frequentFlyerNumber;
+    }
+
+    public String getFrequentFlyerNumber() {
+        return frequentFlyerNumber;
+    }
+
+    public void setFrequentFlyerNumber(String frequentFlyerNumber) {
+        this.frequentFlyerNumber = frequentFlyerNumber;
+    }
+
+    public List<Itinerary> getItineraries() {
+        return 0;
+    }
+}
