@@ -10,7 +10,7 @@ public class Admin extends Person{
     }
     public boolean blockUser (Account account) {
         account.setStatus(AccountStatus.BLOCKED);
-        return true
+        return true;
     }
 
 }

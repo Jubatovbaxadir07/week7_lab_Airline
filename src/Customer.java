@@ -1,3 +1,5 @@
+import java.util.List;
+
 public class Customer extends Person{
     private String frequentFlyerNumber;
 
@@ -15,6 +17,6 @@ public class Customer extends Person{
     }
 
     public List<Itinerary> getItineraries() {
-        return 0;
+        return null;
     }
 }

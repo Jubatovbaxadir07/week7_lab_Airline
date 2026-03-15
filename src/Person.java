@@ -1,9 +1,9 @@
 public abstract class Person {
-    private String name;
-    private Address address;
-    private String email;
-    private String phone;
-    private Account account;
+    protected String name;
+    protected Address address;
+    protected String email;
+    protected String phone;
+    protected Account account;
 
     public Person(String name, Address address, String email, String phone, Account account) {
         this.name = name;
